@@ -1,0 +1,6 @@
+{
+  "name": "Local Audio Harvester",
+  "description": "Python audio metadata harvester script for scanning MP3, WAV, and FLAC files with SHA-256 hash generation and ISRC/ISWC status verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
